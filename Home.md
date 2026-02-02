@@ -1,4 +1,4 @@
-# Project Wiki Structure
+# Project's Wiki
 
 ## 1. Introduction
 
