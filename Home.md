@@ -45,6 +45,7 @@
    - Changelog
 
 ## 10. Todo
+   - Add cache.
    - Make docker-compose config with frontend and backend parts.
    - To increase auto-tests covering.
    - To implement app version API handle.
