@@ -165,6 +165,11 @@ Convert between entities and DTOs.
 ## 8. Contribution Guide
    - How to contribute and Issue reporting 
       - Place send your PR or email to our team to n9056446438@gmail.com
+   - Our Team:
+      - Team-lead: Nikolay
+      - System analytic: Nikolay
+      - Developer: Nikolay
+      - QA engineer: Nikolay
 
 
 ## 9. Release Notes
