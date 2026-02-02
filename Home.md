@@ -117,6 +117,13 @@ Convert between entities and DTOs.
 - **CommentMapper** - converts between Comment entity and Comment/Comments DTO
 - **UserMapper** - converts between User entity and User/UpdateUser DTO
 
+#### File Storage
+
+- Ad images and user avatars are stored on the file system
+- Ad images: `images/` directory
+- User avatars: `src/main/resources/images` directory
+- Image paths are stored in the database
+
 ## 2. Getting Started
    - [See README](https://github.com/NicholasMuestras/example-for-graduate-work/blob/master/README.md)
 
