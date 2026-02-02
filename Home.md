@@ -43,8 +43,7 @@ The API supports standard CRUD operations for all main entities with proper auth
 (maintaining...)
 
 ## 2. Getting Started
-   - Installation guide
-   - Quick start
+   - [See Readme.md](./README.md)
    - Configuration options
 
 ## 3. API Documentation
