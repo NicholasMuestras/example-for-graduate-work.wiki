@@ -135,10 +135,8 @@ Convert between entities and DTOs.
    - [See README](https://github.com/NicholasMuestras/example-for-graduate-work/blob/master/README.md)
 
 ## 3. API Documentation
-   - Overview of available endpoints
-   - Authentication and authorization
-   - Request/response examples
-   - Swagger UI integration
+   - Project has the Swagger UI integration
+   - It use default Basic Auth
 
 ## 4. Technology Stack
 - Java 11
