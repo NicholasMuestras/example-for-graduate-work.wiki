@@ -1,9 +1,46 @@
 # Project Wiki Structure
 
 ## 1. Introduction
-   - Project overview
-   - Key features and functionality
-   - System architecture diagram
+
+#### Project overview and Key features and functionality
+
+This is a backend for an advertisement service.
+The system provides the following functionality:
+
+__1. User Management:__
+
+- User registration and authentication
+- Password management
+- Profile information management (first name, last name, phone)
+- User avatar upload
+- Role-based access control (USER, ADMIN)
+
+__2. Advertisement Management:__
+
+- Create, read, update, and delete advertisements
+- Upload and update advertisement images
+- View all advertisements
+- View user's own advertisements
+
+__3. Comment System:__
+
+- Add comments to advertisements
+- View comments for specific advertisements
+- Edit and delete comments
+- Key entities in the system:
+
+__Users:__ Registered individuals who can post advertisements and comments
+
+__Advertisements:__ Items or services being offered, with title, price, description, and image
+
+__Comments:__ User feedback on specific advertisements
+
+__Images:__ Associated with both user profiles and advertisements
+
+The API supports standard CRUD operations for all main entities with proper authentication and authorization controls.
+
+#### System architecture diagram
+(maintaining...)
 
 ## 2. Getting Started
    - Installation guide
