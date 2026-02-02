@@ -76,11 +76,16 @@ The API supports standard CRUD operations for all main entities with proper auth
    - Request/response examples
    - Swagger UI integration
 
-## 4. Core Components
-   - User management system
-   - Advertisement service
-   - Comment system
-   - Image handling
+## 4. Technology Stack
+- Java 11
+- Spring Boot 2.7.15
+- Spring Web MVC
+- Spring Data JPA
+- Spring Security
+- PostgreSQL (primary database), H2 (for testing)
+- Lombok
+- OpenAPI 3 (springdoc-openapi-ui)
+- Maven
 
 ## 5. Development Guide
    - Project structure
