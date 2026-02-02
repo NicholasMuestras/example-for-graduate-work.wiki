@@ -40,7 +40,31 @@ __Images:__ Associated with both user profiles and advertisements
 The API supports standard CRUD operations for all main entities with proper authentication and authorization controls.
 
 #### System architecture diagram
-(maintaining...)
+
+```
++-------------------+     +-------------------+     +-------------------+
+|                   |     |                   |     |                   |
+|   Frontend        |     |   Controllers     |     |   Services        |
+|  (React App)      |<--->|  (REST API)       |<--->|  (Business Logic) |
+|                   |     |                   |     |                   |
++-------------------+     +-------------------+     +-------------------+
+                                    |                        |
+                                    v                        v
+                          +-------------------+     +-------------------+
+                          |                   |     |                   |
+                          |   Repositories    |<--->|   Mappers         |
+                          |  (Data Access)    |     |  (Entity<->DTO)   |
+                          |                   |     |                   |
+                          +-------------------+     +-------------------+
+                                    |
+                                    v
+                          +-------------------+
+                          |                   |
+                          |   Database        |
+                          |  (PostgreSQL)     |
+                          |                   |
+                          +-------------------+
+```
 
 ## 2. Getting Started
    - [See README](https://github.com/NicholasMuestras/example-for-graduate-work/blob/master/README.md)
