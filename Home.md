@@ -101,9 +101,8 @@ The API supports standard CRUD operations for all main entities with proper auth
    - Known issues you can revise on this project's repository-issues part and [inside README](https://github.com/NicholasMuestras/example-for-graduate-work/blob/master/README.md).
 
 ## 8. Contribution Guide
-   - How to contribute
+   - How to contribute and Issue reporting 
       - Place send your PR or email to our team to n9056446438@gmail.com
-   - Issue reporting
 
 
 ## 9. Release Notes
