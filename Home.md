@@ -43,8 +43,8 @@ The API supports standard CRUD operations for all main entities with proper auth
 (maintaining...)
 
 ## 2. Getting Started
-   - [See Readme.md](./README.md)
-   - Configuration options
+   - [See README](https://github.com/NicholasMuestras/example-for-graduate-work/blob/master/README.md)
+   - Configuration options (maintaining...)
 
 ## 3. API Documentation
    - Overview of available endpoints
