@@ -2,7 +2,7 @@
 
 ## 1. Introduction
 
-#### Project overview and Key features and functionality
+### Project overview and Key features and functionality
 
 This is a backend for an advertisement service.
 The system provides the following functionality:
@@ -39,7 +39,7 @@ __Images:__ Associated with both user profiles and advertisements
 
 The API supports standard CRUD operations for all main entities with proper authentication and authorization controls.
 
-#### System architecture diagram
+### System architecture diagram
 
 ```
 +-------------------+     +-------------------+     +-------------------+
