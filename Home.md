@@ -114,5 +114,6 @@ The API supports standard CRUD operations for all main entities with proper auth
    - Make docker-compose config with frontend and backend parts.
    - To increase auto-tests covering.
    - To implement app version API handle.
+   - To implement atifrod logic.
 
 
