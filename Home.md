@@ -39,6 +39,13 @@ __Images:__ Associated with both user profiles and advertisements
 
 The API supports standard CRUD operations for all main entities with proper authentication and authorization controls.
 
+### Security
+
+- Spring Security for authentication and authorization
+- Access rights validation in services
+- Passwords are stored in hashed form
+- Access to protected endpoints only for authenticated users
+
 ### System architecture diagram
 
 ```
