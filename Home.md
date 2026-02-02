@@ -66,9 +66,59 @@ The API supports standard CRUD operations for all main entities with proper auth
                           +-------------------+
 ```
 
+#### Controllers
+Handle HTTP requests and return responses. Implemented as REST controllers.
+
+- **AdsController** - manages ads and comments
+  - `/ads` - CRUD operations for ads
+  - `/ads/{id}/comments` - CRUD operations for comments
+  - `/ads/{id}/image` - manages ad images
+
+- **UsersController** - manages user data
+  - `/users/me` - get and update user information
+  - `/users/me/image` - update user avatar
+  - `/users/set_password` - change password
+
+- **AuthController** - authentication and registration
+  - `/login` - user authentication
+  - `/register` - register new user
+
+#### Services
+Contain the application's business logic. Implement interfaces that define the contract.
+
+- **AdsService** - business logic for ads and comments management
+- **UsersService** - business logic for user management
+- **AuthService** - business logic for authentication and registration
+
+#### Repositories
+Provide data access through Spring Data JPA.
+
+- **AdsRepository** - access to ad data
+- **CommentRepository** - access to comment data
+- **UserRepository** - access to user data
+
+#### Entities
+JPA entities representing database tables.
+
+- **Ads** - advertisement
+- **Comment** - comment on an advertisement
+- **User** - user
+
+#### DTO (Data Transfer Objects)
+Objects for transferring data between application layers and in HTTP requests/responses.
+
+- Models from `io.swagger.model` - used for API
+- DTOs from `ru.skypro.homework.dto` - used for internal operations
+
+#### Mappers
+Convert between entities and DTOs.
+
+- **AdsMapper** - converts between Ads entity and Ad/ExtendedAd DTO
+- **CommentMapper** - converts between Comment entity and Comment/Comments DTO
+- **UserMapper** - converts between User entity and User/UpdateUser DTO
+
 ## 2. Getting Started
    - [See README](https://github.com/NicholasMuestras/example-for-graduate-work/blob/master/README.md)
-   - Configuration options (maintaining...)
 
 ## 3. API Documentation
    - Overview of available endpoints
