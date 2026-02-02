@@ -98,7 +98,7 @@ The API supports standard CRUD operations for all main entities with proper auth
    - Database configuration
 
 ## 7. Troubleshooting
-   - Known issues
+   - Known issues you can revise on this project's repository-issues part and [inside README](https://github.com/NicholasMuestras/example-for-graduate-work/blob/master/README.md).
 
 ## 8. Contribution Guide
    - How to contribute
