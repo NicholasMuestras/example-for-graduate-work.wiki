@@ -37,12 +37,13 @@
 
 ## 8. Contribution Guide
    - How to contribute
+      - Place send your PR or email to our team to n9056446438@gmail.com
    - Issue reporting
 
 
 ## 9. Release Notes
-   - Version history
-   - Changelog
+   - Version history and Changelog:
+      - 1.0.0-alpha
 
 ## 10. Todo
    - Add cache.
